@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HDI Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Human Development Index Predictor</h1>
+
+<form action="/predict" method="post">
+
+<input type="number" step="any" name="life_expectancy"
+placeholder="Life Expectancy" required>
+
+<input type="number" step="any" name="mean_years_school"
+placeholder="Mean Years of Schooling" required>
+
+<input type="number" step="any" name="gross_income"
+placeholder="Gross National Income Per Capita" required>
+
+<button type="submit">
+Predict HDI
+</button>
+
+</form>
+
+<h2>{{ prediction_text }}</h2>
+
+</div>
+
+</body>
+</html>
